@@ -1,0 +1,29 @@
+Voice AI Assistant Knowledge Base
+
+This is Aafaq's personal AI assistant built with LangChain, Chroma vector store, and OpenAI embeddings.
+
+Key Features:
+- Voice-powered interaction using speech recognition and text-to-speech
+- RAG (Retrieval-Augmented Generation) for context-aware responses
+- Persistent memory using Chroma vector database
+- Modular architecture for easy maintenance and extension
+
+Technical Stack:
+- LangChain for LLM orchestration
+- Chroma for vector storage and similarity search
+- HuggingFace embeddings for text vectorization
+- Ollama with TinyLlama model for local LLM inference
+- SpeechRecognition for voice input
+- pyttsx3 for text-to-speech output
+
+The assistant can:
+- Answer questions based on stored knowledge
+- Remember and learn from new information
+- Process voice commands and respond with speech
+- Handle both voice and text input modes
+- Maintain conversation context
+
+Usage:
+- Say "add doc" or "add note" followed by text to store new information
+- Ask questions naturally through voice or text
+- Say "exit", "quit", "bye", or "goodbye" to end the session
